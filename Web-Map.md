@@ -20,3 +20,5 @@ Replit: https://replit.com/t/music-nerd/repls/Web-Idea-1
 DEPLOYED LINK: https://[web-map.replit.app](https://web-map.replit.app/)/
 
 ![image](https://github.com/user-attachments/assets/127811d1-0f84-4a23-9072-022a59faeceb)
+
+6/30: Linked MN database, fixed collaborators nodes
