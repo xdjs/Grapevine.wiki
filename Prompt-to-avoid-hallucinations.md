@@ -1,4 +1,4 @@
-Issue:
+Issue: https://github.com/issues/assigned?issue=xdjs%7CArtistWebMap%7C49
 
 Original Prompt: Generate a list of producers and songwriters who have collaborated with artist ${artistName}. For each producer and songwriter, include their top 3 collaborating artists (biggest artists they have worked with). Focus on real, verified collaborations from the music industry. Include up to 5 producers and 5 songwriters who have actually worked with ${artistName}. Each producer and songwriter should have exactly 3 top collaborating artists listed.
 
