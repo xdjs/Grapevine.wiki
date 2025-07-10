@@ -1,3 +1,4 @@
 https://github.com/xdjs/ArtistWebMap/issues/87
 
-Grapevine is a free, interactive music discovery tool that visually maps out how your favorite artists are connected through the producers, songwriters, and collaborators behind the scenes. Just type in a name, and Grapevine visualizes their creative network, revealing unexpected links, shared collaborators, and hidden influences.
+
+Grapevine is a free, interactive music discovery tool that visually maps connections between artists through shared producers, writers, and collaborators. Just type in a name, and Grapevine reveals a dynamic web of creative links—uncovering hidden influences, mutual collaborators, and surprising crossovers. It invites both casual listeners and die-hard fans to explore the creative networks behind the artists they love—and the ones they’re about to discover.
