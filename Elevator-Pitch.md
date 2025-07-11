@@ -11,4 +11,4 @@ It invites both casual listeners and die-hard fans to explore the creative netwo
 
 This product gives people dopamine by finding their own way through the discovery of artists who collaborate.
 
-Grapevine is a free, interactive music discovery tool that makes you feel like an insider. Just type in any artist you love, and Grapevine instantly maps out their hidden network of producers, writers, and other artists. It turns every fan into a music detective — so you leave feeling smarter, more connected, and with a playlist of artists you’re excited to explore next.
+Grapevine is a free, interactive music discovery tool that makes you feel like an insider. Just type in any artist you love, and Grapevine instantly maps out their hidden network of producers, writers, and other artists. It turns every fan into a music detective — so you leave feeling smarter, more connected, and with a **plethora** of artists you’re excited to explore next.
